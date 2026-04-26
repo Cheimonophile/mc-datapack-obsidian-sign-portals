@@ -1,6 +1,6 @@
-data modify storage obsidian_sign_portals:tp x set string block ~ ~ ~ front_text.messages[1] 1 -1
-data modify storage obsidian_sign_portals:tp y set string block ~ ~ ~ front_text.messages[2] 1 -1
-data modify storage obsidian_sign_portals:tp z set string block ~ ~ ~ front_text.messages[3] 1 -1
+data modify storage obsidian_sign_portals:tp x set string block ~ ~ ~ front_text.messages[1]
+data modify storage obsidian_sign_portals:tp y set string block ~ ~ ~ front_text.messages[2]
+data modify storage obsidian_sign_portals:tp z set string block ~ ~ ~ front_text.messages[3]
 scoreboard players set @s osp.cooldown 60
 
 execute if data storage obsidian_sign_portals:tp {x:""} run tellraw @s [{"text":"[Obsidian Sign Portals] Sign line 2 (X) is empty.","color":"red"}]
