@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Block Portals — step on an obsidian block with a sign on top to teleport to the X/Y/Z written on lines 2-4."
+  }
+}
