@@ -1,1 +1,5 @@
-{ "values": ["minecraft:obsidian", "minecraft:crying_obsidian"] }
+{
+  "values": [
+    "minecraft:obsidian"
+  ]
+}

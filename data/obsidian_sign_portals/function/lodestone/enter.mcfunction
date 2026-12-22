@@ -1,5 +1,5 @@
-# Runs as and at a player whose feet just entered a sign on top of a lodestone.
-# The sign is at ~ ~ ~ and the lodestone at ~ ~-1 ~.
+# Runs as and at a player whose feet just entered a sign on top of a #obsidian_sign_portals:lodestone_base block (lodestone or crying obsidian).
+# The sign is at ~ ~ ~ and that block at ~ ~-1 ~.
 tag @s add on_lodestone
 
 # The sign's dimension and block position identify the lodestone
