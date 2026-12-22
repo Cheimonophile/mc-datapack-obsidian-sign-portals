@@ -16,11 +16,11 @@ Base structure and IDs
       - [x] Error message that you can't recalibrate a full lodestone
     - [x] if the ID of the sign and the lodestone match
       - [x] No message
-- Every 10 ticks, a loop over command storage checks each registered lodestone whose chunk is loaded
-  - If the block there is no longer a lodestone, its ID is removed from command storage
+- [x] Every 10 ticks, a loop over command storage checks each registered lodestone whose chunk is loaded
+  - [x] If the block there is no longer a lodestone, its ID is removed from command storage
 
 Sign Duplication
-- Place an empty sign on a registered lodestone.  The storage loop gives it the lodestone's ID
+- [x] Place an empty sign on a registered lodestone and step into it. The sign gets the lodestone's ID
 - To remove the the ID from a sign, just craft it with a new crafting recipe.
 
 Visibility
