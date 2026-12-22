@@ -6,9 +6,5 @@ execute store result storage obsidian_sign_portals:data last_id int 1 run scoreb
 # Write it onto the sign
 data modify block ~ ~ ~ components."minecraft:custom_data".portal_id set from storage obsidian_sign_portals:data last_id
 
-# Point the ID at the sign's location, dimension, and direction
 data modify storage obsidian_sign_portals:tmp sign.id set from storage obsidian_sign_portals:data last_id
-function obsidian_sign_portals:lodestone/sign_yaw
-data modify storage obsidian_sign_portals:data lodestones append from storage obsidian_sign_portals:tmp sign
-
-tellraw @s [{"text":"[Obsidian Sign Portals] Lodestone registered as portal ID ","color":"gray"},{"score":{"name":"#id","objective":"osp.tmp"},"color":"aqua"}]
+function obsidian_sign_portals:lodestone/register
