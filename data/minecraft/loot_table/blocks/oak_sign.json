@@ -10,26 +10,11 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:oak_sign",
-          "modifier": [
-            {
-              "type": "minecraft:copy_components",
-              "source": "block_entity",
-              "include": ["minecraft:custom_data", "minecraft:lore"]
-            },
-            {
-              "type": "minecraft:set_name",
-              "target": "item_name",
-              "name": {"text": "DEBUG: datapack loot table ran", "color": "red"}
-            },
-            {
-              "type": "minecraft:copy_custom_data",
-              "source": "block_entity",
-              "ops": [
-                {"source": "is_waxed", "target": "debug.is_waxed", "op": "replace"},
-                {"source": "components", "target": "debug.components", "op": "replace"}
-              ]
-            }
-          ]
+          "modifier": {
+            "type": "minecraft:copy_components",
+            "source": "block_entity",
+            "include": ["minecraft:custom_data", "minecraft:lore"]
+          }
         }
       ],
       "rolls": 1.0
