@@ -17,6 +17,19 @@
               "function": "minecraft:copy_components",
               "source": "block_entity",
               "include": ["minecraft:custom_data", "minecraft:lore"]
+            },
+            {
+              "function": "minecraft:set_name",
+              "target": "item_name",
+              "name": {"text": "DEBUG: datapack loot table ran", "color": "red"}
+            },
+            {
+              "function": "minecraft:copy_custom_data",
+              "source": "block_entity",
+              "ops": [
+                {"source": "is_waxed", "target": "debug.is_waxed", "op": "replace"},
+                {"source": "components", "target": "debug.components", "op": "replace"}
+              ]
             }
           ]
         }
