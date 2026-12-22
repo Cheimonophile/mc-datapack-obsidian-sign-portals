@@ -1,1 +1,5 @@
-{ "values": ["obsidian_sign_portals:tick"] }
+{
+  "values": [
+    "obsidian_sign_portals:tick"
+  ]
+}

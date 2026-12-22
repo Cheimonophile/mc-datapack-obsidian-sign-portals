@@ -1,1 +1,5 @@
-{ "values": ["obsidian_sign_portals:load"] }
+{
+  "values": [
+    "obsidian_sign_portals:load"
+  ]
+}
