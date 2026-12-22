@@ -1,14 +1,14 @@
 Base structure and IDs
-- Player jumps on an empty lodestone (no command storage entry for its position) with a sign on top
-  - If the sign is empty (no existing id)
-      - Sign gets gets new NBT data ID
+- [x] Player steps on an empty lodestone (no command storage entry for its position) with a sign on top
+  - [x] If the sign is empty (no existing id)
+      - [x] Sign gets gets new NBT data ID
       - Command Storage points that ID at the location, dimension, and direction, of the sign on the lodestone
   - If the sign is not empty (has an existing id)
     - if command storage already has coords for that ID
       - Error message that you can't recalibrate a lodestone to an existing ID if the old lodestone still exists
     - else
       - Command storage ID is updated to the new location, dimension, and direction of the sign on the lodestone
-- Player jumps on a full lodestone (has a command storage entry for its position) with a sign on top
+- Player steps on a full lodestone (has a command storage entry for its position) with a sign on top
   - If the sign is empty
     - The sign gains the ID of the lodestone
   - If the sign is not empty
@@ -37,13 +37,13 @@ Technical Notes
 - Command storage keeps two lookups, always updated together:
   - ID → location, dimension, and direction (for teleporting)
   - Position → ID (for telling whether a lodestone is registered, and which ID it has)
-- The crying obsidian teleport check runs every tick, but only acts on the first tick a player stands on it. Otherwise a sign with a removed ID would repeat its message 20 times a second.
-  - When it fires, tag the player `on_pad`. Skip tagged players, and remove the tag once they step off.
+- The lodestone and crying obsidian checks run every tick, but only act when a player's feet first enter the sign. Otherwise a sign with a removed ID would repeat its message 20 times a second.
+  - When a check fires, tag the player (`on_lodestone` or `on_pad`). Skip tagged players, and remove the tag once their feet leave the sign. Stepping back into the sign fires the check again.
     ```mcfunction
     # tick: act only when a player isn't already marked as on a pad
     execute as @a[tag=!on_pad] at @s if block ~ ~-1 ~ minecraft:crying_obsidian if block ~ ~ ~ #minecraft:standing_signs run function ns:pad/enter
-    # clear the mark once they step off
-    execute as @a[tag=on_pad] at @s unless block ~ ~-1 ~ minecraft:crying_obsidian run tag @s remove on_pad
+    # clear the mark once their feet leave the sign
+    execute as @a[tag=on_pad] at @s unless block ~ ~ ~ #minecraft:standing_signs run tag @s remove on_pad
     ```
 
 Other Notes
