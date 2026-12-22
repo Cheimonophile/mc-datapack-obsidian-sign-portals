@@ -27,18 +27,18 @@ Visibility
 - [x] Always show the signs ID when you hover over the sign in inventory
 
 Teleportation
-- When a player steps on a crying obsidian with a sign with the ID on top of it, the player teleports to the top of the loadstone that has the sign on it, facing the same direction as the sign.
-  - If the sign's ID isn't in command storage (its lodestone was broken), show a "Destination no longer exists" message instead
+- [x] When a player steps on a crying obsidian with a sign with the ID on top of it, the player teleports to the top of the loadstone that has the sign on it, facing the same direction as the sign.
+  - [x] If the sign's ID isn't in command storage (its lodestone was broken), show a "Destination no longer exists" message instead
 
 
 
 Technical Notes
 - [x] Sign IDs will be preserved with dropped loot tables.
-- Command storage keeps one `lodestones` list. Each entry holds an ID and its sign's location, dimension, and direction: `{id, dim, x, y, z, yaw}`
-  - Search it by ID when teleporting
-  - Search it by position to tell whether a lodestone is registered, and which ID it has
-- The lodestone and crying obsidian checks run every tick, but only act when a player's feet first enter the sign. Otherwise a sign with a removed ID would repeat its message 20 times a second.
-  - When a check fires, tag the player (`on_lodestone` or `on_pad`). Skip tagged players, and remove the tag once their feet leave the sign. Stepping back into the sign fires the check again.
+- [x] Command storage keeps one `lodestones` list. Each entry holds an ID and its sign's location, dimension, and direction: `{id, dim, x, y, z, yaw}`
+  - [x] Search it by ID when teleporting
+  - [x] Search it by position to tell whether a lodestone is registered, and which ID it has
+- [x] The lodestone and crying obsidian checks run every tick, but only act when a player's feet first enter the sign. Otherwise a sign with a removed ID would repeat its message 20 times a second.
+  - [x] When a check fires, tag the player (`on_lodestone` or `on_pad`). Skip tagged players, and remove the tag once their feet leave the sign. Stepping back into the sign fires the check again.
     ```mcfunction
     # tick: act only when a player isn't already marked as on a pad
     execute as @a[tag=!on_pad] at @s if block ~ ~-1 ~ minecraft:crying_obsidian if block ~ ~ ~ #minecraft:standing_signs run function ns:pad/enter

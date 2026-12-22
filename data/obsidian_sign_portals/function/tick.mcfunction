@@ -3,3 +3,6 @@ execute as @a at @s unless score @s osp.cooldown matches 1.. if block ~ ~-1 ~ mi
 
 execute as @a[tag=!on_lodestone] at @s if block ~ ~-1 ~ minecraft:lodestone if block ~ ~ ~ #minecraft:standing_signs run function obsidian_sign_portals:lodestone/enter
 execute as @a[tag=on_lodestone] at @s unless block ~ ~ ~ #minecraft:standing_signs run tag @s remove on_lodestone
+
+execute as @a[tag=!on_pad] at @s if block ~ ~-1 ~ minecraft:crying_obsidian if block ~ ~ ~ #minecraft:standing_signs run function obsidian_sign_portals:pad/enter
+execute as @a[tag=on_pad] at @s unless block ~ ~ ~ #minecraft:standing_signs run tag @s remove on_pad
