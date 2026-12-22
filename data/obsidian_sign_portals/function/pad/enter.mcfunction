@@ -1,4 +1,4 @@
-# Runs as and at a player whose feet just entered a sign on top of crying obsidian.
+# Runs as and at a player whose feet just entered a sign on top of a #obsidian_sign_portals:portal_base block (obsidian or crying obsidian).
 tag @s add on_pad
 
 # The sign's ID; a sign without one does nothing
