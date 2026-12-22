@@ -5,6 +5,6 @@ execute store result storage obsidian_sign_portals:data last_id int 1 run scoreb
 
 # Write it onto the sign
 data modify storage obsidian_sign_portals:tmp sign.id set from storage obsidian_sign_portals:data last_id
-function obsidian_sign_portals:lodestone/write_id with storage obsidian_sign_portals:tmp sign
+function obsidian_sign_portals:destination/write_id with storage obsidian_sign_portals:tmp sign
 
-function obsidian_sign_portals:lodestone/register
+function obsidian_sign_portals:destination/register
