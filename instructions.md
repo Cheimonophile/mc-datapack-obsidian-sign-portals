@@ -8,9 +8,9 @@ Base structure and IDs
       - [x] Error message that you can't recalibrate a lodestone to an existing ID if the old lodestone still exists
     - [x] else
       - [x] Command storage ID is updated to the new location, dimension, and direction of the sign on the lodestone
-- Player steps on a full lodestone (has a command storage entry for its position) with a sign on top
-  - If the sign is empty
-    - The sign gains the ID of the lodestone
+- [x] Player steps on a full lodestone (has a command storage entry for its position) with a sign on top
+  - [x] If the sign is empty
+    - [x] The sign gains the ID of the lodestone
   - If the sign is not empty
     - If the ID of the sign and the lodestone don't match
       - Error message that you can't recalibrate a full lodestone
