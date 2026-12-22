@@ -2,7 +2,7 @@ Base structure and IDs
 - [x] Player steps on an empty lodestone (no command storage entry for its position) with a sign on top
   - [x] If the sign is empty (no existing id)
       - [x] Sign gets gets new NBT data ID
-      - Command Storage points that ID at the location, dimension, and direction, of the sign on the lodestone
+      - [x] Command Storage points that ID at the location, dimension, and direction, of the sign on the lodestone
   - If the sign is not empty (has an existing id)
     - if command storage already has coords for that ID
       - Error message that you can't recalibrate a lodestone to an existing ID if the old lodestone still exists
@@ -34,9 +34,9 @@ Teleportation
 
 Technical Notes
 - Sign IDs will be preserved with dropped loot tables.
-- Command storage keeps two lookups, always updated together:
-  - ID → location, dimension, and direction (for teleporting)
-  - Position → ID (for telling whether a lodestone is registered, and which ID it has)
+- Command storage keeps one `lodestones` list. Each entry holds an ID and its sign's location, dimension, and direction: `{id, dim, x, y, z, yaw}`
+  - Search it by ID when teleporting
+  - Search it by position to tell whether a lodestone is registered, and which ID it has
 - The lodestone and crying obsidian checks run every tick, but only act when a player's feet first enter the sign. Otherwise a sign with a removed ID would repeat its message 20 times a second.
   - When a check fires, tag the player (`on_lodestone` or `on_pad`). Skip tagged players, and remove the tag once their feet leave the sign. Stepping back into the sign fires the check again.
     ```mcfunction

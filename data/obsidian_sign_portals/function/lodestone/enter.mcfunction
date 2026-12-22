@@ -3,6 +3,7 @@
 tag @s add on_lodestone
 
 # The sign's dimension and block position identify the lodestone
+data remove storage obsidian_sign_portals:tmp sign
 data modify storage obsidian_sign_portals:tmp sign.dim set from entity @s Dimension
 data modify storage obsidian_sign_portals:tmp sign.x set from block ~ ~ ~ x
 data modify storage obsidian_sign_portals:tmp sign.y set from block ~ ~ ~ y
