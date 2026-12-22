@@ -33,7 +33,7 @@ Teleportation
 
 
 Technical Notes
-- Sign IDs will be preserved with dropped loot tables.
+- [x] Sign IDs will be preserved with dropped loot tables.
 - Command storage keeps one `lodestones` list. Each entry holds an ID and its sign's location, dimension, and direction: `{id, dim, x, y, z, yaw}`
   - Search it by ID when teleporting
   - Search it by position to tell whether a lodestone is registered, and which ID it has
