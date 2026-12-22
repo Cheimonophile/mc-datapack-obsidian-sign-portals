@@ -11,11 +11,11 @@ Base structure and IDs
 - [x] Player steps on a full lodestone (has a command storage entry for its position) with a sign on top
   - [x] If the sign is empty
     - [x] The sign gains the ID of the lodestone
-  - If the sign is not empty
-    - If the ID of the sign and the lodestone don't match
-      - Error message that you can't recalibrate a full lodestone
-    - if the ID of the sign and the lodestone match
-      - No message
+  - [x] If the sign is not empty
+    - [x] If the ID of the sign and the lodestone don't match
+      - [x] Error message that you can't recalibrate a full lodestone
+    - [x] if the ID of the sign and the lodestone match
+      - [x] No message
 - Every 10 ticks, a loop over command storage checks each registered lodestone whose chunk is loaded
   - If the block there is no longer a lodestone, its ID is removed from command storage
 
