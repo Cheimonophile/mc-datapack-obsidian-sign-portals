@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:crimson_sign"],
+  "result": {
+    "id": "minecraft:crimson_sign",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:jungle_sign"],
+  "result": {
+    "id": "minecraft:jungle_sign",
+    "count": 1
+  }
+}

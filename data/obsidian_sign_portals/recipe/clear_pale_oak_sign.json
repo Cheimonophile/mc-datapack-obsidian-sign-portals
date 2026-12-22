@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:pale_oak_sign"],
+  "result": {
+    "id": "minecraft:pale_oak_sign",
+    "count": 1
+  }
+}
