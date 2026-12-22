@@ -21,7 +21,7 @@ Base structure and IDs
 
 Sign Duplication
 - [x] Place an empty sign on a registered lodestone and step into it. The sign gets the lodestone's ID
-- To remove the the ID from a sign, just craft it with a new crafting recipe.
+- [x] To remove the the ID from a sign, just craft it with a new crafting recipe.
 
 Visibility
 - Always show the signs ID when you hover over the sign in inventory

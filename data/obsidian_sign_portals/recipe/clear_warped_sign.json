@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:warped_sign"],
+  "result": {
+    "id": "minecraft:warped_sign",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:acacia_sign"],
+  "result": {
+    "id": "minecraft:acacia_sign",
+    "count": 1
+  }
+}
