@@ -1,6 +1,6 @@
 {
   "pack": {
-    "description": "Obsidian Sign Portals — sign-based teleports between lodestones, crying obsidian pads, and obsidian X/Y/Z signs.",
+    "description": "Obsidian Sign Portals — sign-based teleports from crying obsidian pads to lodestones.",
     "min_format": 121,
     "max_format": 121
   }
