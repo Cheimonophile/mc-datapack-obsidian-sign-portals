@@ -2,7 +2,7 @@
 # Macro arguments: that entry's $(id), $(dim), $(x), $(y), $(z), $(yaw).
 
 # An empty sign gains the lodestone's ID
-$execute unless data storage obsidian_sign_portals:tmp sign.id run data modify block ~ ~ ~ components."minecraft:custom_data".portal_id set value $(id)
+$execute unless data storage obsidian_sign_portals:tmp sign.id run function obsidian_sign_portals:lodestone/write_id {id:$(id)}
 $execute unless data storage obsidian_sign_portals:tmp sign.id run tellraw @s [{"text":"[Obsidian Sign Portals] Sign given portal ID ","color":"gray"},{"text":"$(id)","color":"aqua"}]
 
 # A sign with a different ID can't recalibrate a full lodestone

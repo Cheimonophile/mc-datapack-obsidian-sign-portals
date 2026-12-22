@@ -24,7 +24,7 @@ Sign Duplication
 - [x] To remove the the ID from a sign, just craft it with a new crafting recipe.
 
 Visibility
-- Always show the signs ID when you hover over the sign in inventory
+- [x] Always show the signs ID when you hover over the sign in inventory
 
 Teleportation
 - When a player steps on a crying obsidian with a sign with the ID on top of it, the player teleports to the top of the loadstone that has the sign on it, facing the same direction as the sign.
